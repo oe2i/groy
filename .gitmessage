@@ -1,0 +1,27 @@
+# FORMATS (Choose based on change complexity):
+#   ONELINE: <type> | <scope>: <short summary>
+#   FULL:    <type> | <scope>: <short summary>
+#
+#            <Optional summary paragraph explaining the "why">
+#            - Itemized change 1
+#            - Itemized change 2
+#
+# EXAMPLES:
+#   feature | number: add currency-aware amount formatting in words and figures
+#
+#   refactor | auth: simplify token refresh flow
+#   - Extract JWT validation into standalone middleware
+#   - Remove redundant session checks on public routes
+#
+# TYPES:
+#   feature   - New feature or capability
+#   fix       - Bug fixes, patches, and urgent hotfixes
+#   optimize  - Performance, speed, memory, or bundle optimizations
+#   refactor  - Code restructuring without changing behavior
+#   build     - Build system, Vite, Docker, assets, or CI/CD pipelines
+#   chore     - Housekeeping, configs, and recurring maintenance (e.g. deps, vet:trust)
+#   release   - Version bumps, changelogs, or release tagging
+#   docs      - Documentation changes
+#   test      - Adding or updating tests
+#   style     - Formatting, linting, or code style (no logic change)
+#   revert    - Reverting a previous commit
