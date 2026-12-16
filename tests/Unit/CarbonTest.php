@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 use Carbon\CarbonImmutable;
-use Oe2i\Groy\Support\Carbon;
+use Groy\Support\Carbon;
 
 it('extends CarbonImmutable', function (): void {
     $date = Carbon::parse('2026-12-16 14:30:45');

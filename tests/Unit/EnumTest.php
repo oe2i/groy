@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-use Oe2i\Groy\Support\Traits\Enum;
+use Groy\Support\Traits\Enum;
 
 enum SampleStatus: string
 {

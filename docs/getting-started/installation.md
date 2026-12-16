@@ -8,7 +8,7 @@
 ## Install via Composer
 
 ```bash
-composer require oe2i/groy
+composer require groy/groy
 ```
 
 ## Publish Configuration

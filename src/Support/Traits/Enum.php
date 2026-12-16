@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Oe2i\Groy\Support\Traits;
+namespace Groy\Support\Traits;
 
 use InvalidArgumentException;
 use ValueError;

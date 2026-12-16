@@ -12,7 +12,7 @@ composer ao:pest
 
 - Feature tests live in `tests/Feature/`.
 - Unit tests live in `tests/Unit/`.
-- `tests/TestCase.php` registers `Oe2i\Groy\Providers\GroyServiceProvider` automatically.
+- `tests/TestCase.php` registers `Groy\Providers\GroyServiceProvider` automatically.
 
 ## Quality & Static Analysis
 

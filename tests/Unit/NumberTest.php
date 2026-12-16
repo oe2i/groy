@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-use Oe2i\Groy\Support\Number;
+use Groy\Support\Number;
 
 it('defaults to ₦when no currency is specified', function (): void {
     expect(Number::toAmount(2500.75))->toBe([

@@ -1,13 +1,13 @@
 # Debug
 
-`Oe2i\Groy\Support\Debug` provides formatted variable dumping (CLI plain text or escaped HTML), execution-terminating oversight helpers, and existence checks.
+`Groy\Support\Debug` provides formatted variable dumping (CLI plain text or escaped HTML), execution-terminating oversight helpers, and existence checks.
 
 ## Usage
 
 ### Dumping Variables
 
 ```php
-use Oe2i\Groy\Support\Debug;
+use Groy\Support\Debug;
 
 Debug::dump(['name' => 'Groy', 'active' => true], 'Payload');
 ```

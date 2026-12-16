@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Oe2i\Groy\Support;
+namespace Groy\Support;
 
 use Illuminate\Support\Number as IlluminateNumber;
 use InvalidArgumentException;
