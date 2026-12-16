@@ -7,7 +7,7 @@
 [![CI](https://github.com/oe2i/groy/actions/workflows/ci.yml/badge.svg)](https://github.com/oe2i/groy/actions/workflows/ci.yml)
 [![Tests](https://img.shields.io/github/actions/workflow/status/oe2i/groy/tests.yml?style=flat-square&label=Tests)](https://github.com/oe2i/groy/actions/workflows/tests.yml)
 [![Latest Release](https://img.shields.io/github/v/release/oe2i/groy?style=flat-square&include_prereleases&label=Latest%20Release)](https://github.com/oe2i/groy/releases)
-[![Total Downloads](https://img.shields.io/packagist/dt/oe2i/groy?style=flat-square&label=Downloads)](https://packagist.org/packages/oe2i/groy)
+[![Total Downloads](https://img.shields.io/packagist/dt/groy/groy?style=flat-square&label=Downloads)](https://packagist.org/packages/groy/groy)
 [![License](https://img.shields.io/github/license/oe2i/groy?style=flat-square&label=License)](LICENSE)
 
 [![PHP](https://img.shields.io/badge/PHP-8.5%2B-777BB4?style=flat-square&logo=php&logoColor=white)](https://www.php.net/)
@@ -43,7 +43,7 @@ Groy is a developer-friendly Laravel library built to streamline web application
 Install via Composer (requires PHP `^8.5` and Laravel `^13.0`):
 
 ```bash
-composer require oe2i/groy
+composer require groy/groy
 ```
 
 See the [installation guide](docs/getting-started/installation.md) for full setup details.

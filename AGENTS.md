@@ -1,12 +1,12 @@
 # AGENTS.md
 
-This is `oe2i/groy`, an opinionated Laravel 13 package starter kit (PHP 8.5+).
+This is `groy/groy`, an opinionated Laravel 13 package starter kit (PHP 8.5+).
 
 ## Project Structure
-- `src/` — Package source code (PSR-4 namespace `Oe2i\Groy\`).
-- `tests/` — Pest 5 test suite using Orchestra Testbench (`Oe2i\Groy\Tests\`).
+- `src/` — Package source code (PSR-4 namespace `Groy\`).
+- `tests/` — Pest 5 test suite using Orchestra Testbench (`Groy\Tests\`).
 - `config/` — Publishable package configuration.
-- `scripts/` — Helper scripts (`configure.php`, `release.php`).
+- `scripts/` — Helper scripts (`release.php`).
 
 ## Coding Standards & Verification
 - **PHP:** 8.5+, `declare(strict_types=1);`, full type declarations.

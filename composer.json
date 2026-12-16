@@ -1,6 +1,6 @@
 {
   "$schema": "https://getcomposer.org/schema.json",
-  "name": "oe2i/groy",
+  "name": "groy/groy",
   "description": "Groy - a Laravel package designed to accelerate web application development with clean utilities and expressive helpers",
   "type": "library",
   "license": "MIT",
@@ -68,18 +68,18 @@
   },
   "autoload": {
     "psr-4": {
-      "Oe2i\\Groy\\": "src/"
+      "Groy\\": "src/"
     }
   },
   "autoload-dev": {
     "psr-4": {
-      "Oe2i\\Groy\\Tests\\": "tests/"
+      "Groy\\Tests\\": "tests/"
     }
   },
   "extra": {
     "laravel": {
       "providers": [
-        "Oe2i\\Groy\\Providers\\GroyServiceProvider"
+        "Groy\\Providers\\GroyServiceProvider"
       ]
     }
   },
@@ -163,7 +163,6 @@
     ],
     "oe:release": "@php scripts/release.php --ci",
     "release": "@php scripts/release.php",
-    "oe:init": "@php scripts/configure.php",
     "oe:init-git": [
       "git init -b main",
       "git add .",
@@ -203,7 +202,6 @@
     "types:check": "Run PHPStan / Larastan static analysis",
     "test:type-coverage": "Enforce minimum 90% Pest type coverage",
     "ci:check": "Run the full CI verification suite",
-    "oe:init": "Initialize package name, PSR-4 namespace, and description",
     "oe:init-git": "Initialize git (main + spartan branches), create initial commit, and install hooks",
     "oe:sync-spartan-main": "Sync the spartan dev branch with origin/main and push",
     "oe:push-spartan": "Run full CI checks and push to the spartan branch",

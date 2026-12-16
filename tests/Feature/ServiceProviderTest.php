@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-use Oe2i\Groy\Providers\GroyServiceProvider;
+use Groy\Providers\GroyServiceProvider;
 
 it('boots the package service provider', function (): void {
     expect(app()->getProvider(GroyServiceProvider::class))

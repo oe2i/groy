@@ -1,9 +1,9 @@
 # Number
 
-`Oe2i\Groy\Support\Number` extends `Illuminate\Support\Number`, adding expressive currency formatting in both figures and words.
+`Groy\Support\Number` extends `Illuminate\Support\Number`, adding expressive currency formatting in both figures and words.
 
 ```php
-use Oe2i\Groy\Support\Number;
+use Groy\Support\Number;
 ```
 
 ---

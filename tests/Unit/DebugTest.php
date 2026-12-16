@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-use Oe2i\Groy\Support\Debug;
+use Groy\Support\Debug;
 
 enum DebugSampleEnum: string
 {
