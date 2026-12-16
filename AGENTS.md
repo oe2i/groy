@@ -27,6 +27,7 @@ composer oe:rector-dry # Dry-run Rector
 ```
 
 ## Git & Releases
+- **Commit Messages:** Strictly follow the template in `.gitmessage` (`<type> | <scope>: <short summary>`, using only the types defined there: `feature`, `fix`, `optimize`, `refactor`, `build`, `chore`, `release`, `docs`, `test`, `style`, `revert`).
 - **Default branch:** `main` (active development).
 - **Release branch:** `spartan` (`composer oe:push-spartan` runs `oe:ci` before pushing).
 - **Releases:** `composer release -- <major|minor|patch> [--alpha|--beta|--rc]` from `spartan`, or merge a PR to `main` with `[release:major|minor|patch]` in the title/body.
