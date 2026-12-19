@@ -106,7 +106,7 @@
     ],
     "oe:coverage": [
       "@putenv XDEBUG_MODE=coverage",
-      "./vendor/bin/pest --coverage"
+      "./vendor/bin/pest --coverage --min=85"
     ],
     "oe:parallel": "./vendor/bin/pest --parallel",
     "oe:pest": "./vendor/bin/pest",
