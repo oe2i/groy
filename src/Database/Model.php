@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Groy\Support\Database;
+namespace Groy\Database;
 
 use Groy\Support\Carbon;
 use Illuminate\Database\Eloquent\Builder;

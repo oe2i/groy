@@ -2,8 +2,8 @@
 
 declare(strict_types=1);
 
+use Groy\Database\Model;
 use Groy\Support\Carbon;
-use Groy\Support\Database\Model;
 use Illuminate\Database\Eloquent\Attributes\Table;
 use Illuminate\Database\Eloquent\Attributes\Unguarded;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
